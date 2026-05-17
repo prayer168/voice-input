@@ -1,0 +1,20 @@
+# PyInstaller
+dist/
+build/
+*.spec.bak
+
+# Inno Setup output
+Output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model cache
+.cache/
+
+# IDE
+.vscode/
+.idea/

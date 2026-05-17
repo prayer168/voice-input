@@ -1,0 +1,13 @@
+{
+    "model": "large-v3",
+    "language": "zh",
+    "initial_prompt": "以下是繁體中文語音辨識結果。",
+    "sample_rate": 16000,
+    "chunk_duration_ms": 100,
+    "vad_enabled": false,
+    "vad_energy_threshold": 0.04,
+    "vad_silence_chunks": 10,
+    "vad_min_speech_chunks": 6,
+    "ctrl_tap_max_duration": 0.4,
+    "no_speech_threshold": 0.6
+}
